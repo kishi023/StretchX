@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icon kiểu Lucide: nét 2dp, đầu/góc bo tròn. Tô màu bằng setColorFilter. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M3,14 L3,12 A9,9 0 0 1 21,12 L21,14 M3,14 L6,14 A1,1 0 0 1 7,15 L7,19 A1,1 0 0 1 6,20 L5,20 A2,2 0 0 1 3,18 Z M21,14 L18,14 A1,1 0 0 0 17,15 L17,19 A1,1 0 0 0 18,20 L19,20 A2,2 0 0 0 21,18 Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
