@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Icon kiểu Lucide "orbit": quỹ đạo + tâm. Tô màu bằng setColorFilter. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp" android:height="24dp"
-    android:viewportWidth="24" android:viewportHeight="24">
-    <path android:pathData="M3,12 C3,8.7 7,6 12,6 C17,6 21,8.7 21,12 C21,15.3 17,18 12,18 C7,18 3,15.3 3,12 Z M12,3 C14.5,3 16.5,7 16.5,12 C16.5,17 14.5,21 12,21 C9.5,21 7.5,17 7.5,12 C7.5,7 9.5,3 12,3 Z M12,12 L12.01,12" android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
-</vector>
